@@ -1,0 +1,1 @@
+$ opencode run --model openai/gpt-5.2#high "Review this migration plan"

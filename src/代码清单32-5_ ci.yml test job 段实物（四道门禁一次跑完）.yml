@@ -1,0 +1,78 @@
+# source=.github\workflows\ci.yml（冻结 tag v0.3.86-20260926，L16-L92 段）
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    # DB-First（ADR-0025/ADR-0033）：src/db/schema.ts 是 pull 产物、已入 git。
+    # CI 起 postgres 服务仅供 db.smoke.test 验 shared target DDL 可执行；
+    # build/typecheck 不连 DB。
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: lab_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      DATABASE_URL: postgresql://postgres:postgres@localhost:5432/lab_test
+      # 2026-09-04 ADR-0019：build 时 next.js collect page data 会 import route 模块，
+      # sso/callback 等路由顶层 requireEnv 触发；CI 必须 seed 同款 dev 值（与
+      # tests/setup.ts ADR0019_TEST_ENV 镜像），prod 真值由 deploy 脚本注入。
+      # 禁 fallback 字面量（CLAUDE.md §2 硬规则）—— CI 不传 → build 必 throw。
+      SAAS_IDP_URL: http://localhost:5101
+      SAAS_UI_BASE_URL: http://localhost:5101
+      SAAS_OAUTH_CLIENT_ID: lab-management
+      SAAS_OAUTH_CLIENT_SECRET: ci-build-placeholder-secret
+      SAAS_OAUTH_SCOPE: "lab.read lab.write"
+      SAAS_TENANT_ID: 00000000-0000-0000-0000-000000000001
+      LAB_SAAS_SERVICE_USER: alice
+      LAB_SAAS_SERVICE_PASSWORD: dev123456
+      LAB_AUTH_DEV_PASSWORD: dev123456
+      NEXT_PUBLIC_SAAS_BASE_URL: http://localhost:5101
+      NEXT_PUBLIC_LAB_APP_CODE: lab-management
+      NEXT_PUBLIC_SAAS_OAUTH_CLIENT_ID: lab-management
+      NEXT_PUBLIC_API_BASE_URL: ""
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          # node 24 与本仓 lockfile 一致;npm 11 解析正常(见 CLAUDE.md §5)
+          node-version: "24"
+          cache: "npm"
+          registry-url: https://registry.npmmirror.com/
+      # shared 仓作为 sibling 被 checkout(gen:shared 读 ../lab-management-system-shared/...)
+      # multi-repo-family.md §2 强制 sibling 引用,不以包依赖 import
+      - name: Checkout shared sibling
+        run: git clone --depth 1 https://x-access-token:${GITHUB_TOKEN}@github.com/zcqiand/lab-management-system-shared.git ../lab-management-system-shared
+      # msw 仓已删（msw 剔除 Phase 4 提前）：@lab/management-system-msw 走仓内 vendor/msw
+      - name: Install dependencies
+        run: npm ci
+      # shared-openapi.yaml 生成 src/api/endpoints/(gitignored,见 CLAUDE.md §3)
+      - name: gen:shared
+        run: npm run gen:shared
+      # Build —— src/db/schema.ts 已入 git（DB-First），build 无需任何 DB 产物步骤
+      - name: Build
+        run: npm run build
+      - name: L1 format
+        run: npx --no prettier --check src tests
+      - name: L2 lint
+        run: npx --no eslint src tests
+      - name: L3 typecheck
+        run: npx --no tsc --noEmit
+      - name: L4 test
+        # 2026-09-04 ADR-0020 family-wide 真库分层：CI 跑编译+mock+smoke，gate 跑真库 mutate。
+        # *-pg.test.ts 直连 lab_test 真库，CI 的 postgres service 只有空库；
+        # 家族约定「CI=编译+mock / gate=真库」，与 .NET [Trait("Category","RealDb")]
+        # / springboot @Tag("pg") + -DexcludedGroups=pg 同款：
+        # 测试代码本身不再 skip（用户禁），CI workflow 决定不跑，gate 全量跑。
+        # db.smoke.test.ts 保留跑（它只创建/丢弃 lab_smoke schema，不污染 public）。
+        # vitest CLI --exclude 不过滤文件（a5fbe8b 后首次真跑到 L4 才暴露），走 config env 门。
+        env:
+          VITEST_SKIP_PG: "1"
+        run: npx --no vitest run
