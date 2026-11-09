@@ -4,7 +4,7 @@
 
 《OpenCode 从入门到项目实践》是一本基于 OpenCode v2.0.x 官方文档快照（2026-10-04 抓取）写作、直接从 v2 讲起的全景实战书：以「不锁厂商的开源 AI 编码栈」为主线，从 0 元本地模型（Ollama＋Qwen）或每月 10 美元的 OpenCode Go 订阅任一路径起步，经 v2 全新定制体系，在两个真实 Next.js 15＋React 19 案例仓上走完从安装到可部署多租户 SaaS 的完整路线。写作期发现的功能变化统一记入附录版本漂移清单，正文口径保持稳定。
 
-全书 42 章五卷：卷一三端安装与模型接入，卷二会话、规则、权限与恢复，卷三定制体系（配置全解、agents、commands、skills、plugins、MCP、policies、worktrees），卷四项目一实验室管理系统（架构到容器化 CI），卷五项目二 SaaS 多租户身份平台进阶（到生产部署）。你不需要 AI 编码工具的使用经验：有基本编程经验、会用命令行即可开读；Windows 读者按第 2 章独立二进制安装专节起步，案例卷涉及 Next.js 项目，有前端经验会更顺，没有也能跟跑。
+全书 42 章五卷：卷一三端安装与模型接入，卷二会话、规则、权限与恢复，卷三定制体系（配置全解、agents、commands、skills、plugins、MCP、policies、worktrees），卷四项目一实验室管理系统（架构到容器化 CI），卷五项目二 SaaS 多租户多应用身份平台进阶（到生产部署）。你不需要 AI 编码工具的使用经验：有基本编程经验、会用命令行即可开读；Windows 读者按第 2 章独立二进制安装专节起步，案例卷涉及 Next.js 项目，有前端经验会更顺，没有也能跟跑。
 
 ## 本书特点
 
@@ -25,7 +25,7 @@
 | 仓库名 | 说明 |
 | :--- | :--- |
 | lab-management-system-nextjs @ v0.3.86-20260926 | 基于 Next.js 15 / React 19 / TypeScript 的实验室管理系统贯穿项目，覆盖架构对话、数据模型、业务模块、测试、调试到容器化 CI 的全流程 |
-| saas-identity-platform-nextjs @ v0.7.69-20260926 | 基于 Next.js 15 / React 19 / TypeScript 的 SaaS 多租户身份平台，覆盖多租户设计、JWT 认证授权、团队协作与生产部署进阶 |
+| saas-identity-platform-nextjs @ v0.7.69-20260926 | 基于 Next.js 15 / React 19 / TypeScript 的 SaaS 多租户多应用身份平台，覆盖多租户设计、JWT 认证授权、团队协作与生产部署进阶 |
 
 > 配套案例仓库为独立可跑工程，均以冻结 tag 发布，含完整测试与 CI，clone 即跑；仓库地址随本书配书资源公布。
 
