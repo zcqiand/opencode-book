@@ -1,65 +1,67 @@
-# OpenCode 从入门到项目实践 - 代码清单
+# OpenCode from Basics to Practice - Code Listings
 
-## 关于本书
+English | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [Deutsch](README.de.md) | [Español](README.es.md)
 
-《OpenCode 从入门到项目实践》是一本基于 OpenCode v2.0.x 官方文档快照（2026-10-04 抓取）写作、直接从 v2 讲起的全景实战书：以「不锁厂商的开源 AI 编码栈」为主线，从 0 元本地模型（Ollama＋Qwen）或每月 10 美元的 OpenCode Go 订阅任一路径起步，经 v2 全新定制体系，在两个真实 Next.js 15＋React 19 案例仓上走完从安装到可部署多租户 SaaS 的完整路线。写作期发现的功能变化统一记入附录版本漂移清单，正文口径保持稳定。
+## About This Book
 
-全书 42 章五卷：卷一三端安装与模型接入，卷二会话、规则、权限与恢复，卷三定制体系（配置全解、agents、commands、skills、plugins、MCP、policies、worktrees），卷四项目一实验室管理系统（架构到容器化 CI），卷五项目二 SaaS 多租户多应用身份平台进阶（到生产部署）。你不需要 AI 编码工具的使用经验：有基本编程经验、会用命令行即可开读；Windows 读者按第 2 章独立二进制安装专节起步，案例卷涉及 Next.js 项目，有前端经验会更顺，没有也能跟跑。
+OpenCode from Basics to Practice is a comprehensive hands-on book written against an official OpenCode v2.0.x documentation snapshot (captured 2026-10-04) and starting directly with v2. Its main thread is a vendor-neutral open-source AI coding stack: start from either free local models (Ollama + Qwen) or the $10/month OpenCode Go subscription, move through the new v2 customization system, and complete the full path from installation to a deployable multi-tenant SaaS on two real Next.js 15 + React 19 case repositories. Feature changes discovered during writing are recorded in the appendix version-drift list, keeping the main text stable.
 
-## 本书特点
+The book has 42 chapters in five volumes: Volume 1 covers installation on three clients and model access; Volume 2 covers sessions, rules, permissions, and recovery; Volume 3 covers the customization system (full configuration reference, agents, commands, skills, plugins, MCP, policies, worktrees); Volume 4 is Project 1, the laboratory management system (from architecture to containerized CI); and Volume 5 is Project 2, the SaaS multi-tenant multi-app identity platform, advanced (through production deployment). No experience with AI coding tools is required: basic programming experience and comfort with the command line are enough to start. Windows readers start with the dedicated section on standalone-binary installation in Chapter 2; the case-study volumes involve Next.js projects, so front-end experience helps, but you can follow along without it.
 
-**第一，从 v2 讲起的新一代教程。** 基于 v2.0.x 官方文档快照写作，版本漂移内容统一进附录，买六个月后内容仍然对得上界面。
+## What Makes This Book Different
 
-**第二，v2 全新定制体系，一卷系统讲解。** 配置全解、自定义 agents／commands／skills、插件、MCP、policies、worktrees 逐章展开，交付一套个人或团队级「开箱即用」配置模板。
+**First, a new-generation tutorial that starts with v2.** Written against an official v2.0.x documentation snapshot, with version-drift content moved into the appendix, the book still matches the interface six months after purchase.
 
-**第三，双真实案例仓贯穿，终点不是示范小工具。** 项目一实验室管理系统从架构走到容器化 CI，项目二收束于可部署的多租户 SaaS，两仓均冻结 tag、构建流水线全绿，代码清单与仓库一一对应，clone 即跑。
+**Second, the entirely new v2 customization system, explained systematically in one volume.** The full configuration reference, custom agents/commands/skills, plugins, MCP, policies, and worktrees are covered chapter by chapter, delivering a ready-to-use configuration template for individuals or teams.
 
-**第四，模型无关，全谱系可复现。** 全书 42 章的每一个实操，都可在 0 元本地栈（Ollama＋Qwen）与 OpenCode Go 订阅两条路线中任选一条完整复现，另有 20 余个原生云厂商 provider 任你切换。
+**Third, two real case repositories run through the book, and the destination is not a toy demo.** Project 1, the laboratory management system, goes from architecture to containerized CI; Project 2 culminates in a deployable multi-tenant SaaS. Both repositories have frozen tags and all-green build pipelines, and the code listings map one-to-one to the repositories: clone and run.
 
-**第五，TUI／Desktop／Web 三端协同一次讲透。** 三端自 v2.0 起同一版本线，Web 端经 opencode pair 远程驱动同一会话，第 41 章用生产项目完成一次真实迭代。
+**Fourth, model-agnostic and reproducible across the whole spectrum.** Every hands-on exercise in all 42 chapters can be reproduced end to end on either the free local stack (Ollama + Qwen) or the OpenCode Go subscription, and more than 20 native cloud provider options are available to switch between.
 
-**第六，每章交付物导向，Windows 上手专节。** 学完的标准不是「读完」，是章末验收清单逐项达成；官方包管理器不支持 Windows 的痛点，在第 2 章以独立二进制安装专节正面处理。
+**Fifth, TUI/Desktop/Web collaboration across all three clients, explained in one pass.** Since v2.0 the three clients share the same version line; the Web client remotely drives the same session via opencode pair, and Chapter 41 completes a real iteration on a production project.
 
-## 案例仓库
+**Sixth, every chapter is deliverable-oriented, with a dedicated Windows getting-started section.** The standard for finishing a chapter is not "read to the end" but checking off every item on the end-of-chapter acceptance checklist; the pain point that the official package manager does not support Windows is addressed head-on in Chapter 2 with a dedicated standalone-binary installation section.
 
-| 仓库名 | 说明 |
+## Case Repositories
+
+| Repository | Description |
 | :--- | :--- |
-| lab-management-system-nextjs @ v0.3.86-20260926 | 基于 Next.js 15 / React 19 / TypeScript 的实验室管理系统贯穿项目，覆盖架构对话、数据模型、业务模块、测试、调试到容器化 CI 的全流程 |
-| saas-identity-platform-nextjs @ v0.7.69-20260926 | 基于 Next.js 15 / React 19 / TypeScript 的 SaaS 多租户多应用身份平台，覆盖多租户设计、JWT 认证授权、团队协作与生产部署进阶 |
+| lab-management-system-nextjs @ v0.3.86-20260926 | A Next.js 15 / React 19 / TypeScript laboratory management system that runs through the book, covering the full flow from architecture conversations, data models, and business modules to testing, debugging, and containerized CI |
+| saas-identity-platform-nextjs @ v0.7.69-20260926 | A Next.js 15 / React 19 / TypeScript SaaS multi-tenant multi-app identity platform, covering multi-tenant design, JWT authentication and authorization, team collaboration, and advanced production deployment |
 
-> 配套案例仓库为独立可跑工程，均以冻结 tag 发布，含完整测试与 CI，clone 即跑；仓库地址随本书配书资源公布。
+> The companion case repositories are standalone runnable projects, each released under a frozen tag with complete tests and CI—clone and run; the repository URLs are announced with the book's companion resources.
 
-## 代码清单说明
+## About the Code Listings
 
-本书所有代码清单均收录于本目录，对应书稿中「代码清单 N-M」标题块。
+All code listings in the book are collected in this directory, corresponding to the "代码清单 N-M" (Listing N-M) caption blocks in the manuscript.
 
-### 运行环境
+### Environment
 
 ```bash
-# 模型接入二选一：OpenCode Go 订阅（云端，第 3 章）或 0 元本地栈 Ollama＋Qwen（第 4 章）
-# OpenCode CLI v2 安装（macOS/Linux；Windows 读者按书第 2 章独立二进制专节安装）
+# Choose one model-access route: OpenCode Go subscription (cloud, Chapter 3) or the free local stack Ollama + Qwen (Chapter 4)
+# OpenCode CLI v2 installation (macOS/Linux; Windows readers follow the standalone-binary section in Chapter 2 of the book)
 curl -fsSL https://opencode.ai/v2/install | bash
 opencode --version
-# 0 元本地栈：安装 Ollama 后拉取 Qwen Coder 模型（版本档位以书第 4 章实测为准）
+# Free local stack: install Ollama, then pull the Qwen Coder model (for version tiers, refer to the hands-on tests in Chapter 4 of the book)
 ollama pull qwen2.5-coder:7b
-# 案例卷（第 25-42 章）环境要求：Node.js LTS、Git 2.x、PostgreSQL、Docker
+# Case-study volumes (Chapters 25-42) requirements: Node.js LTS, Git 2.x, PostgreSQL, Docker
 node --version
 git --version
 psql --version
 docker compose version
-# 克隆双案例仓库后切到冻结 tag（仓库地址随本书配书资源公布）
+# After cloning both case repositories, check out the frozen tags (repository URLs are announced with the book's companion resources)
 cd lab-management-system-nextjs
 git checkout v0.3.86-20260926
 npm ci
 npm run dev
-# 运行案例仓自带测试防线（Vitest）
+# Run the test defense suite bundled with the case repository (Vitest)
 npm run test
 ```
 
-### 目录结构
+### Directory Structure
 
 ```
 src/
-├── 代码清单1-* … 代码清单39-*   # 第 1-39 章，共 62 个清单文件（命名「代码清单N-M_ 描述.扩展名」）
-└── extracted_code_manifest.json   # 全部清单索引（title/lang/chapter_file/line/extracted_file/source）
+├── 代码清单1-* … 代码清单39-*   # Chapters 1-39, 62 listing files in total (named 代码清单N-M_ 描述.扩展名)
+└── extracted_code_manifest.json   # Index of all listings (title/lang/chapter_file/line/extracted_file/source)
 ```
