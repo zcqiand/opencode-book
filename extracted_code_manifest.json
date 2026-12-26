@@ -3,7 +3,7 @@
     "title": "代码清单1-1: OpenCode 版本查询与作者机实抓回执",
     "lang": "bash",
     "chapter_file": "chapter-001.md",
-    "line": 84,
+    "line": 105,
     "extracted_file": "src\\代码清单1-1_ OpenCode 版本查询与作者机实抓回执.sh",
     "source": null
   },
@@ -11,7 +11,7 @@
     "title": "代码清单1-2: 基础环境核对命令（Node 与 npm 版本）",
     "lang": "bash",
     "chapter_file": "chapter-001.md",
-    "line": 93,
+    "line": 114,
     "extracted_file": "src\\代码清单1-2_ 基础环境核对命令（Node 与 npm 版本）.sh",
     "source": null
   },
@@ -19,7 +19,7 @@
     "title": "代码清单2-1: 官方脚本安装（macOS/Linux）",
     "lang": "bash",
     "chapter_file": "chapter-002.md",
-    "line": 43,
+    "line": 81,
     "extracted_file": "src\\代码清单2-1_ 官方脚本安装（macOS_Linux）.sh",
     "source": null
   },
@@ -27,7 +27,7 @@
     "title": "代码清单2-2: Homebrew 安装",
     "lang": "bash",
     "chapter_file": "chapter-002.md",
-    "line": 51,
+    "line": 89,
     "extracted_file": "src\\代码清单2-2_ Homebrew 安装.sh",
     "source": null
   },
@@ -35,7 +35,7 @@
     "title": "代码清单2-3: npm 安装",
     "lang": "bash",
     "chapter_file": "chapter-002.md",
-    "line": 57,
+    "line": 95,
     "extracted_file": "src\\代码清单2-3_ npm 安装.sh",
     "source": null
   },
@@ -43,7 +43,7 @@
     "title": "代码清单2-4: Windows 独立二进制下载与首验回执",
     "lang": "bash",
     "chapter_file": "chapter-002.md",
-    "line": 76,
+    "line": 114,
     "extracted_file": "src\\代码清单2-4_ Windows 独立二进制下载与首验回执.sh",
     "source": null
   },
@@ -59,7 +59,7 @@
     "title": "代码清单3-2: 引用格式写错的两类报错（写作期实抓）",
     "lang": "bash",
     "chapter_file": "chapter-003.md",
-    "line": 80,
+    "line": 101,
     "extracted_file": "src\\代码清单3-2_ 引用格式写错的两类报错（写作期实抓）.sh",
     "source": null
   },
@@ -67,7 +67,7 @@
     "title": "代码清单3-3: #variant 写法示例（源自官方文档）",
     "lang": "bash",
     "chapter_file": "chapter-003.md",
-    "line": 91,
+    "line": 112,
     "extracted_file": "src\\代码清单3-3_ #variant 写法示例（源自官方文档）.sh",
     "source": null
   },
@@ -75,7 +75,7 @@
     "title": "代码清单4-1: Ollama 安装与验证（回执以你实抓为准）",
     "lang": "bash",
     "chapter_file": "chapter-004.md",
-    "line": 38,
+    "line": 57,
     "extracted_file": "src\\代码清单4-1_ Ollama 安装与验证（回执以你实抓为准）.sh",
     "source": null
   },
@@ -83,7 +83,7 @@
     "title": "代码清单4-2: 拉取配对模型（模型名以官网模型库页为准）",
     "lang": "bash",
     "chapter_file": "chapter-004.md",
-    "line": 51,
+    "line": 70,
     "extracted_file": "src\\代码清单4-2_ 拉取配对模型（模型名以官网模型库页为准）.sh",
     "source": null
   },
@@ -91,7 +91,7 @@
     "title": "代码清单4-3: 运行时侧自检（可选）",
     "lang": "bash",
     "chapter_file": "chapter-004.md",
-    "line": 65,
+    "line": 84,
     "extracted_file": "src\\代码清单4-3_ 运行时侧自检（可选）.sh",
     "source": null
   },
@@ -99,7 +99,7 @@
     "title": "代码清单4-4: OpenCode 侧查看本地模型（形态以你实抓为准）",
     "lang": "bash",
     "chapter_file": "chapter-004.md",
-    "line": 78,
+    "line": 118,
     "extracted_file": "src\\代码清单4-4_ OpenCode 侧查看本地模型（形态以你实抓为准）.sh",
     "source": null
   },
@@ -107,7 +107,7 @@
     "title": "代码清单4-5: 三类报错原文（写作期实抓）",
     "lang": "bash",
     "chapter_file": "chapter-004.md",
-    "line": 94,
+    "line": 134,
     "extracted_file": "src\\代码清单4-5_ 三类报错原文（写作期实抓）.sh",
     "source": null
   },
@@ -115,7 +115,7 @@
     "title": "代码清单5-1: 命令行待办清单脚本 todo.py",
     "lang": "python",
     "chapter_file": "chapter-005.md",
-    "line": 56,
+    "line": 75,
     "extracted_file": "src\\代码清单5-1_ 命令行待办清单脚本 todo.py.py",
     "source": null
   },
@@ -123,7 +123,7 @@
     "title": "代码清单5-2: 第 1 发实测回执（写作期实抓，形态以你实抓为准）",
     "lang": "bash",
     "chapter_file": "chapter-005.md",
-    "line": 68,
+    "line": 87,
     "extracted_file": "src\\代码清单5-2_ 第 1 发实测回执（写作期实抓，形态以你实抓为准）.sh",
     "source": null
   },
@@ -131,7 +131,7 @@
     "title": "代码清单5-3: 第 2 发实测回执（写作期实抓，形态以你实抓为准）",
     "lang": "bash",
     "chapter_file": "chapter-005.md",
-    "line": 82,
+    "line": 101,
     "extracted_file": "src\\代码清单5-3_ 第 2 发实测回执（写作期实抓，形态以你实抓为准）.sh",
     "source": null
   },
@@ -139,7 +139,7 @@
     "title": "代码清单5-4: 第 3 发模型代跑实测回执（写作期实抓，形态以你实抓为准）",
     "lang": "bash",
     "chapter_file": "chapter-005.md",
-    "line": 96,
+    "line": 115,
     "extracted_file": "src\\代码清单5-4_ 第 3 发模型代跑实测回执（写作期实抓，形态以你实抓为准）.sh",
     "source": null
   },
@@ -147,7 +147,7 @@
     "title": "代码清单5-5: 第 4 发实测回执（写作期实抓，形态以你实抓为准）",
     "lang": "bash",
     "chapter_file": "chapter-005.md",
-    "line": 108,
+    "line": 127,
     "extracted_file": "src\\代码清单5-5_ 第 4 发实测回执（写作期实抓，形态以你实抓为准）.sh",
     "source": null
   },
@@ -155,7 +155,7 @@
     "title": "代码清单5-6: 会话列表实测形态（写作期实抓，以你实抓为准）",
     "lang": "bash",
     "chapter_file": "chapter-005.md",
-    "line": 131,
+    "line": 150,
     "extracted_file": "src\\代码清单5-6_ 会话列表实测形态（写作期实抓，以你实抓为准）.sh",
     "source": null
   },
@@ -163,7 +163,7 @@
     "title": "代码清单5-7: 提交步实测回执（写作期实抓，形态以你实抓为准）",
     "lang": "bash",
     "chapter_file": "chapter-005.md",
-    "line": 148,
+    "line": 167,
     "extracted_file": "src\\代码清单5-7_ 提交步实测回执（写作期实抓，形态以你实抓为准）.sh",
     "source": null
   },
@@ -200,299 +200,299 @@
     "source": null
   },
   {
-    "title": "代码清单25-2: 菜单下发接口（服务端决策落点）",
+    "title": "代码清单25-2: 菜单下发接口（教学片段）",
     "lang": "typescript",
     "chapter_file": "chapter-025.md",
-    "line": 105,
-    "extracted_file": "src\\代码清单25-2_ 菜单下发接口（服务端决策落点）.ts",
+    "line": 112,
+    "extracted_file": "src\\代码清单25-2_ 菜单下发接口（教学片段）.ts",
     "source": null
   },
   {
-    "title": "代码清单25-3: 菜单消费侧（外壳组件的拉取与失败语义）",
+    "title": "代码清单25-3: 菜单消费侧（教学片段）",
     "lang": "typescript",
     "chapter_file": "chapter-025.md",
-    "line": 198,
-    "extracted_file": "src\\代码清单25-3_ 菜单消费侧（外壳组件的拉取与失败语义）.ts",
+    "line": 221,
+    "extracted_file": "src\\代码清单25-3_ 菜单消费侧（教学片段）.ts",
     "source": null
   },
   {
-    "title": "代码清单26-1: 检测专项与检测项目的关联维护（编辑弹窗实物）",
+    "title": "代码清单26-1: 检测专项与检测项目的关联维护（教学片段）",
     "lang": "tsx",
     "chapter_file": "chapter-026.md",
     "line": 81,
-    "extracted_file": "src\\代码清单26-1_ 检测专项与检测项目的关联维护（编辑弹窗实物）.tsx",
+    "extracted_file": "src\\代码清单26-1_ 检测专项与检测项目的关联维护（教学片段）.tsx",
     "source": null
   },
   {
-    "title": "代码清单26-2: 检测项目与检测参数的关联维护（资质等级与必备标记）",
+    "title": "代码清单26-2: 检测项目与检测参数的关联维护（教学片段）",
     "lang": "tsx",
     "chapter_file": "chapter-026.md",
     "line": 105,
-    "extracted_file": "src\\代码清单26-2_ 检测项目与检测参数的关联维护（资质等级与必备标记）.tsx",
+    "extracted_file": "src\\代码清单26-2_ 检测项目与检测参数的关联维护（教学片段）.tsx",
     "source": null
   },
   {
-    "title": "代码清单27-1: 请求层公共路径实物（令牌注入与 401 统一分流）",
+    "title": "代码清单27-1: 请求层公共路径（教学片段）",
     "lang": "tsx",
     "chapter_file": "chapter-027.md",
-    "line": 33,
-    "extracted_file": "src\\代码清单27-1_ 请求层公共路径实物（令牌注入与 401 统一分流）.tsx",
+    "line": 46,
+    "extracted_file": "src\\代码清单27-1_ 请求层公共路径（教学片段）.tsx",
     "source": null
   },
   {
-    "title": "代码清单27-2: 新建合同弹窗与提交分支（页面实物）",
+    "title": "代码清单27-2: 新建合同弹窗与提交分支（教学片段）",
     "lang": "tsx",
     "chapter_file": "chapter-027.md",
-    "line": 83,
-    "extracted_file": "src\\代码清单27-2_ 新建合同弹窗与提交分支（页面实物）.tsx",
+    "line": 126,
+    "extracted_file": "src\\代码清单27-2_ 新建合同弹窗与提交分支（教学片段）.tsx",
     "source": null
   },
   {
-    "title": "代码清单27-3: 行内删除动作（页面实物）",
+    "title": "代码清单27-3: 行内删除动作（教学片段）",
     "lang": "tsx",
     "chapter_file": "chapter-027.md",
-    "line": 120,
-    "extracted_file": "src\\代码清单27-3_ 行内删除动作（页面实物）.tsx",
+    "line": 163,
+    "extracted_file": "src\\代码清单27-3_ 行内删除动作（教学片段）.tsx",
     "source": null
   },
   {
-    "title": "代码清单28-1: 接样单列表页骨架与三态过滤挂锚（页面实物）",
+    "title": "代码清单28-1: 接样单列表页骨架与三态过滤挂锚（教学片段）",
     "lang": "tsx",
     "chapter_file": "chapter-028.md",
     "line": 46,
-    "extracted_file": "src\\代码清单28-1_ 接样单列表页骨架与三态过滤挂锚（页面实物）.tsx",
+    "extracted_file": "src\\代码清单28-1_ 接样单列表页骨架与三态过滤挂锚（教学片段）.tsx",
     "source": null
   },
   {
-    "title": "代码清单28-2: 新建接样入口（工具条动作实物）",
+    "title": "代码清单28-2: 新建接样入口（教学片段）",
     "lang": "tsx",
     "chapter_file": "chapter-028.md",
     "line": 67,
-    "extracted_file": "src\\代码清单28-2_ 新建接样入口（工具条动作实物）.tsx",
+    "extracted_file": "src\\代码清单28-2_ 新建接样入口（教学片段）.tsx",
     "source": null
   },
   {
-    "title": "代码清单28-3: 页头会话信息展示（骨架页头实物）",
+    "title": "代码清单28-3: 页头会话信息展示（教学片段）",
     "lang": "tsx",
     "chapter_file": "chapter-028.md",
-    "line": 118,
-    "extracted_file": "src\\代码清单28-3_ 页头会话信息展示（骨架页头实物）.tsx",
+    "line": 130,
+    "extracted_file": "src\\代码清单28-3_ 页头会话信息展示（教学片段）.tsx",
     "source": null
   },
   {
-    "title": "代码清单28-4: 租户切换入口（切换器实物）",
+    "title": "代码清单28-4: 租户切换入口（教学片段）",
     "lang": "tsx",
     "chapter_file": "chapter-028.md",
-    "line": 167,
-    "extracted_file": "src\\代码清单28-4_ 租户切换入口（切换器实物）.tsx",
+    "line": 195,
+    "extracted_file": "src\\代码清单28-4_ 租户切换入口（教学片段）.tsx",
     "source": null
   },
   {
-    "title": "代码清单29-1: 仪表盘容器实物（容器包裹三区块与锚位）",
+    "title": "代码清单29-1: 仪表盘容器（教学片段）",
     "lang": "tsx",
     "chapter_file": "chapter-029.md",
-    "line": 40,
-    "extracted_file": "src\\代码清单29-1_ 仪表盘容器实物（容器包裹三区块与锚位）.tsx",
+    "line": 55,
+    "extracted_file": "src\\代码清单29-1_ 仪表盘容器（教学片段）.tsx",
     "source": null
   },
   {
-    "title": "代码清单29-2: 流程环节壳组件实物（属性化签名与流程锚组）",
+    "title": "代码清单29-2: 流程环节壳组件（教学片段）",
     "lang": "tsx",
     "chapter_file": "chapter-029.md",
-    "line": 71,
-    "extracted_file": "src\\代码清单29-2_ 流程环节壳组件实物（属性化签名与流程锚组）.tsx",
+    "line": 86,
+    "extracted_file": "src\\代码清单29-2_ 流程环节壳组件（教学片段）.tsx",
     "source": null
   },
   {
-    "title": "代码清单29-3: 字典类列表组件实物（一件服务四页的属性化签名）",
+    "title": "代码清单29-3: 字典类列表组件（教学片段）",
     "lang": "tsx",
     "chapter_file": "chapter-029.md",
-    "line": 109,
-    "extracted_file": "src\\代码清单29-3_ 字典类列表组件实物（一件服务四页的属性化签名）.tsx",
+    "line": 141,
+    "extracted_file": "src\\代码清单29-3_ 字典类列表组件（教学片段）.tsx",
     "source": null
   },
   {
-    "title": "代码清单30-1: 转换表实物（状态次序一表收全）",
+    "title": "代码清单30-1: 转换表（教学片段）",
     "lang": "ts",
     "chapter_file": "chapter-030.md",
     "line": 51,
-    "extracted_file": "src\\代码清单30-1_ 转换表实物（状态次序一表收全）.ts",
+    "extracted_file": "src\\代码清单30-1_ 转换表（教学片段）.ts",
     "source": null
   },
   {
-    "title": "代码清单30-2: 流程 reducer 实物（纯函数全分支）",
+    "title": "代码清单30-2: 流程 reducer（教学片段）",
     "lang": "ts",
     "chapter_file": "chapter-030.md",
-    "line": 94,
-    "extracted_file": "src\\代码清单30-2_ 流程 reducer 实物（纯函数全分支）.ts",
+    "line": 137,
+    "extracted_file": "src\\代码清单30-2_ 流程 reducer（教学片段）.ts",
     "source": null
   },
   {
-    "title": "代码清单30-3: 状态容器转发段实物（复用同一套校验路径）",
+    "title": "代码清单30-3: 状态容器转发段（教学片段）",
     "lang": "ts",
     "chapter_file": "chapter-030.md",
-    "line": 146,
-    "extracted_file": "src\\代码清单30-3_ 状态容器转发段实物（复用同一套校验路径）.ts",
+    "line": 189,
+    "extracted_file": "src\\代码清单30-3_ 状态容器转发段（教学片段）.ts",
     "source": null
   },
   {
-    "title": "代码清单30-4: 任务安排页装配段实物（功能锚声明式挂载）",
+    "title": "代码清单30-4: 任务安排页装配段（教学片段）",
     "lang": "tsx",
     "chapter_file": "chapter-030.md",
-    "line": 173,
-    "extracted_file": "src\\代码清单30-4_ 任务安排页装配段实物（功能锚声明式挂载）.tsx",
+    "line": 216,
+    "extracted_file": "src\\代码清单30-4_ 任务安排页装配段（教学片段）.tsx",
     "source": null
   },
   {
-    "title": "代码清单31-1: 守卫收敛到布局，把关只有一处（守卫布局实物）",
+    "title": "代码清单31-1: 守卫收敛到布局，把关只有一处（教学片段）",
     "lang": "tsx",
     "chapter_file": "chapter-031.md",
-    "line": 83,
-    "extracted_file": "src\\代码清单31-1_ 守卫收敛到布局，把关只有一处（守卫布局实物）.tsx",
+    "line": 112,
+    "extracted_file": "src\\代码清单31-1_ 守卫收敛到布局，把关只有一处（教学片段）.tsx",
     "source": null
   },
   {
-    "title": "代码清单32-1: Dockerfile builder 分层段实物（依赖先行，缓存才有的省）",
+    "title": "代码清单32-1: Dockerfile builder 分层段（教学片段，依赖先行，缓存才有的省）",
     "lang": "dockerfile",
     "chapter_file": "chapter-032.md",
-    "line": 29,
-    "extracted_file": "src\\代码清单32-1_ Dockerfile builder 分层段实物（依赖先行，缓存才有的省）.dockerfile",
+    "line": 47,
+    "extracted_file": "src\\代码清单32-1_ Dockerfile builder 分层段（教学片段，依赖先行，缓存才有的省）.dockerfile",
     "source": null
   },
   {
-    "title": "代码清单32-2: Dockerfile runtime 装配与入口段实物（最小产物加探活入口）",
+    "title": "代码清单32-2: Dockerfile runtime 装配与入口段（教学片段，最小产物加探活入口）",
     "lang": "dockerfile",
     "chapter_file": "chapter-032.md",
-    "line": 71,
-    "extracted_file": "src\\代码清单32-2_ Dockerfile runtime 装配与入口段实物（最小产物加探活入口）.dockerfile",
+    "line": 89,
+    "extracted_file": "src\\代码清单32-2_ Dockerfile runtime 装配与入口段（教学片段，最小产物加探活入口）.dockerfile",
     "source": null
   },
   {
     "title": "代码清单32-4: 容器入口脚本启动序列实物（fail-fast、迁移、首启种子、启动）",
     "lang": "sh",
     "chapter_file": "chapter-032.md",
-    "line": 188,
+    "line": 206,
     "extracted_file": "src\\代码清单32-4_ 容器入口脚本启动序列实物（fail-fast、迁移、首启种子、启动）.txt",
     "source": null
   },
   {
-    "title": "代码清单32-5: ci.yml test job 段实物（四道门禁一次跑完）",
+    "title": "代码清单32-5: CI 测试门 job 段（教学片段，四道门禁一次跑完）",
     "lang": "yaml",
     "chapter_file": "chapter-032.md",
-    "line": 275,
-    "extracted_file": "src\\代码清单32-5_ ci.yml test job 段实物（四道门禁一次跑完）.yml",
+    "line": 306,
+    "extracted_file": "src\\代码清单32-5_ CI 测试门 job 段（教学片段，四道门禁一次跑完）.yml",
     "source": null
   },
   {
-    "title": "代码清单32-6: ci.yml deploy 触发与构建推送段实物（tag 到才发货）",
+    "title": "代码清单32-6: CI 部署 job 触发与构建推送段（教学片段，tag 到才发货）",
     "lang": "yaml",
     "chapter_file": "chapter-032.md",
-    "line": 360,
-    "extracted_file": "src\\代码清单32-6_ ci.yml deploy 触发与构建推送段实物（tag 到才发货）.yml",
+    "line": 391,
+    "extracted_file": "src\\代码清单32-6_ CI 部署 job 触发与构建推送段（教学片段，tag 到才发货）.yml",
     "source": null
   },
   {
-    "title": "代码清单34-1: 根布局骨架：全局装配与认证入口收在一处（layout.tsx 全文件）",
+    "title": "代码清单34-1: 根布局骨架：全局装配与认证入口收在一处（根布局文件全量）(教学片段)",
     "lang": "tsx",
     "chapter_file": "chapter-034.md",
     "line": 27,
-    "extracted_file": "src\\代码清单34-1_ 根布局骨架：全局装配与认证入口收在一处（layout.tsx 全文件）.tsx",
+    "extracted_file": "src\\代码清单34-1_ 根布局骨架：全局装配与认证入口收在一处（根布局文件全量）(教学片段).tsx",
     "source": null
   },
   {
-    "title": "代码清单34-2: 授权码链入口：身份从哪来，租户就从哪来（route.ts L63-L102 段）",
+    "title": "代码清单34-2: 授权码链入口：身份从哪来，租户就从哪来（授权链入口处理段）(教学片段)",
     "lang": "tsx",
     "chapter_file": "chapter-034.md",
     "line": 66,
-    "extracted_file": "src\\代码清单34-2_ 授权码链入口：身份从哪来，租户就从哪来（route.ts L63-L102 段）.tsx",
+    "extracted_file": "src\\代码清单34-2_ 授权码链入口：身份从哪来，租户就从哪来（授权链入口处理段）(教学片段).tsx",
     "source": null
   },
   {
-    "title": "代码清单35-1: 租户列表页主体：取数、动作与三分支渲染（page.tsx L52-L195 段）",
+    "title": "代码清单35-1: 租户列表页主体：取数、动作与三分支渲染（页面组件主体段）(教学片段)",
     "lang": "tsx",
     "chapter_file": "chapter-035.md",
     "line": 33,
-    "extracted_file": "src\\代码清单35-1_ 租户列表页主体：取数、动作与三分支渲染（page.tsx L52-L195 段）.tsx",
+    "extracted_file": "src\\代码清单35-1_ 租户列表页主体：取数、动作与三分支渲染（页面组件主体段）(教学片段).tsx",
     "source": null
   },
   {
-    "title": "代码清单35-2: 创建租户的表单壳接法：CrudDialog 创建段（page.tsx L197-L209 段）",
+    "title": "代码清单35-2: 创建租户的表单壳接法：CrudDialog 创建段（页面装配段）(教学片段)",
     "lang": "tsx",
     "chapter_file": "chapter-035.md",
     "line": 203,
-    "extracted_file": "src\\代码清单35-2_ 创建租户的表单壳接法：CrudDialog 创建段（page.tsx L197-L209 段）.tsx",
+    "extracted_file": "src\\代码清单35-2_ 创建租户的表单壳接法：CrudDialog 创建段（页面装配段）(教学片段).tsx",
     "source": null
   },
   {
-    "title": "代码清单36-1: 登录页提交链：请求、收证与错误分支（page.tsx L103-L199 段）",
+    "title": "代码清单36-1: 登录页提交链：请求、收证与错误分支（登录提交处理段）(教学片段)",
     "lang": "tsx",
     "chapter_file": "chapter-036.md",
-    "line": 49,
-    "extracted_file": "src\\代码清单36-1_ 登录页提交链：请求、收证与错误分支（page.tsx L103-L199 段）.tsx",
+    "line": 62,
+    "extracted_file": "src\\代码清单36-1_ 登录页提交链：请求、收证与错误分支（登录提交处理段）(教学片段).tsx",
     "source": null
   },
   {
-    "title": "代码清单36-2: 应用外壳的登出段（app-shell.tsx L84-L113 段）",
+    "title": "代码清单36-2: 应用外壳的登出段（应用外壳组件段）(教学片段)",
     "lang": "tsx",
     "chapter_file": "chapter-036.md",
-    "line": 176,
-    "extracted_file": "src\\代码清单36-2_ 应用外壳的登出段（app-shell.tsx L84-L113 段）.tsx",
+    "line": 189,
+    "extracted_file": "src\\代码清单36-2_ 应用外壳的登出段（应用外壳组件段）(教学片段).tsx",
     "source": null
   },
   {
-    "title": "代码清单36-3: 换新接口的轮换与失效判定（route.ts L133-L166 段）",
+    "title": "代码清单36-3: 换新接口的轮换与失效判定（令牌换新接口处理段）(教学片段)",
     "lang": "tsx",
     "chapter_file": "chapter-036.md",
-    "line": 226,
-    "extracted_file": "src\\代码清单36-3_ 换新接口的轮换与失效判定（route.ts L133-L166 段）.tsx",
+    "line": 260,
+    "extracted_file": "src\\代码清单36-3_ 换新接口的轮换与失效判定（令牌换新接口处理段）(教学片段).tsx",
     "source": null
   },
   {
-    "title": "代码清单36-4: 进程内登记表的轮换原语（oauth-store.ts L51-L84 段）",
+    "title": "代码清单36-4: 进程内登记表的轮换原语（登记表存储实现段）(教学片段)",
     "lang": "tsx",
     "chapter_file": "chapter-036.md",
-    "line": 268,
-    "extracted_file": "src\\代码清单36-4_ 进程内登记表的轮换原语（oauth-store.ts L51-L84 段）.tsx",
+    "line": 302,
+    "extracted_file": "src\\代码清单36-4_ 进程内登记表的轮换原语（登记表存储实现段）(教学片段).tsx",
     "source": null
   },
   {
-    "title": "代码清单37-1: 角色管理页的操作列（角色增删与菜单授权入口）",
+    "title": "代码清单37-1: 角色管理页的操作列（角色增删与菜单授权入口）(教学片段)",
     "lang": "tsx",
     "chapter_file": "chapter-037.md",
-    "line": 41,
-    "extracted_file": "src\\代码清单37-1_ 角色管理页的操作列（角色增删与菜单授权入口）.tsx",
+    "line": 54,
+    "extracted_file": "src\\代码清单37-1_ 角色管理页的操作列（角色增删与菜单授权入口）(教学片段).tsx",
     "source": null
   },
   {
-    "title": "代码清单37-2: 成员页的分配角色操作（多选勾选对话框）",
+    "title": "代码清单37-2: 成员页的分配角色操作（多选勾选对话框）(教学片段)",
     "lang": "tsx",
     "chapter_file": "chapter-037.md",
-    "line": 82,
-    "extracted_file": "src\\代码清单37-2_ 成员页的分配角色操作（多选勾选对话框）.tsx",
+    "line": 95,
+    "extracted_file": "src\\代码清单37-2_ 成员页的分配角色操作（多选勾选对话框）(教学片段).tsx",
     "source": null
   },
   {
-    "title": "代码清单37-3: 菜单授权页的授权保存（角色×菜单勾选写入）",
+    "title": "代码清单37-3: 菜单授权页的授权保存（角色×菜单勾选写入）(教学片段)",
     "lang": "tsx",
     "chapter_file": "chapter-037.md",
-    "line": 158,
-    "extracted_file": "src\\代码清单37-3_ 菜单授权页的授权保存（角色×菜单勾选写入）.tsx",
+    "line": 171,
+    "extracted_file": "src\\代码清单37-3_ 菜单授权页的授权保存（角色×菜单勾选写入）(教学片段).tsx",
     "source": null
   },
   {
-    "title": "代码清单39-1: 授权码支的租户绑定与一次性消费（route.ts L72-L131 段）",
+    "title": "代码清单39-1: 授权码支的租户绑定与一次性消费（授权码交换处理段）(教学片段)",
     "lang": "tsx",
     "chapter_file": "chapter-039.md",
     "line": 74,
-    "extracted_file": "src\\代码清单39-1_ 授权码支的租户绑定与一次性消费（route.ts L72-L131 段）.tsx",
+    "extracted_file": "src\\代码清单39-1_ 授权码支的租户绑定与一次性消费（授权码交换处理段）(教学片段).tsx",
     "source": null
   },
   {
-    "title": "代码清单39-2: 令牌验签链（jwt.ts L113-L131 段）",
+    "title": "代码清单39-2: 令牌验签链（验签核心段）(教学片段)",
     "lang": "ts",
     "chapter_file": "chapter-039.md",
-    "line": 142,
-    "extracted_file": "src\\代码清单39-2_ 令牌验签链（jwt.ts L113-L131 段）.ts",
+    "line": 158,
+    "extracted_file": "src\\代码清单39-2_ 令牌验签链（验签核心段）(教学片段).ts",
     "source": null
   }
 ]
